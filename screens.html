@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شجن | تصميم الشاشات</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<style>
+:root{--ink:#1B2540;--deep:#243252;--mist:#D5DCE8;--rain:#8E9BB3;--rose:#D08FA6;--sand:#EEE9E4}
+*{box-sizing:border-box;margin:0}
+body{background:#10172B;color:var(--mist);font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;padding:32px 16px}
+h1{font-family:Amiri,serif;font-size:36px;text-align:center;margin-bottom:4px}
+.sub{text-align:center;color:var(--rain);margin-bottom:28px}
+.row{display:flex;gap:24px;overflow-x:auto;padding:8px 8px 24px;justify-content:flex-start}
+.cap{text-align:center;color:var(--rain);font-size:14px;margin-top:10px}
+.phone{flex:0 0 290px;height:590px;background:var(--ink);border:2px solid #34426A;border-radius:30px;padding:18px 16px;display:flex;flex-direction:column;gap:14px;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--rain)}
+.logo{font-family:Amiri,serif;font-size:24px;color:var(--mist)}
+.card{background:linear-gradient(170deg,#33406A,#4A3A5E);border-radius:20px;padding:22px 18px;display:flex;flex-direction:column;gap:14px}
+.q{font-family:Amiri,serif;font-size:22px;line-height:1.9;color:var(--sand)}
+.who{font-size:13px;color:var(--rose)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid #3C4A72;border-radius:999px;padding:6px 14px;font-size:14px}
+.chip.on{background:var(--rose);border-color:var(--rose);color:var(--ink);font-weight:600}
+.btn{background:var(--rose);color:var(--ink);border-radius:14px;padding:12px;text-align:center;font-weight:600}
+.btn.ghost{background:none;color:var(--mist);border:1px solid #3C4A72}
+.h{font-size:15px;font-weight:600}
+.item{border-bottom:1px solid #2C3860;padding:12px 0;font-family:Amiri,serif;font-size:18px;line-height:1.8}
+.item small{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:12px;color:var(--rain)}
+.swatches{display:flex;gap:8px}.sw{width:34px;height:34px;border-radius:50%}
+.nav{margin-top:auto;display:flex;justify-content:space-around;border-top:1px solid #2C3860;padding-top:12px;font-size:13px;color:var(--rain)}
+.nav .on{color:var(--rose)}
+</style>
+</head>
+<body>
+<h1>شجن</h1>
+<p class="sub">تصميم الشاشات الأولي لتطبيق الاقتباسات الحزينة</p>
+<div class="row">
+
+<div><div class="phone">
+ <div class="top"><span class="logo">شجن</span><span>اقتباس اليوم</span></div>
+ <div class="card">
+  <div class="q">ما كلُّ ما يتمنّى المرءُ يُدركُهُ<br>تجري الرياحُ بما لا تشتهي السُّفنُ</div>
+  <div class="who">المتنبي</div>
+ </div>
+ <div class="h">كيف حالك الليلة؟</div>
+ <div class="chips"><span class="chip">حنين</span><span class="chip">وجع</span><span class="chip">هدوء</span><span class="chip">غربة</span><span class="chip">فقد</span></div>
+ <div class="btn">اعرض اقتباسات تناسبني</div>
+ <div class="nav"><span class="on">الرئيسية</span><span>الكتّاب</span><span>المفضلة</span><span>الإعدادات</span></div>
+</div><div class="cap">١. الرئيسية</div></div>
+
+<div><div class="phone">
+ <div class="top"><span>‹ رجوع</span><span>حنين</span></div>
+ <div class="chips"><span class="chip on">حنين</span><span class="chip">شعر</span><span class="chip">روايات</span></div>
+ <div class="item">الغيابُ لا يوجع بقدر ما يوجع الانتظار.<small>تأليف التطبيق</small></div>
+ <div class="item">أحنّ إلى خبزِ أمي وقهوةِ أمي ولمسةِ أمي.<small>محمود درويش</small></div>
+ <div class="item">ومن لم يمُت بالسيف مات بغيره.<small>مجهول</small></div>
+ <div class="nav"><span class="on">الرئيسية</span><span>الكتّاب</span><span>المفضلة</span><span>الإعدادات</span></div>
+</div><div class="cap">٢. قائمة الاقتباسات</div></div>
+
+<div><div class="phone">
+ <div class="top"><span>‹ رجوع</span><span>تصميم ومشاركة</span></div>
+ <div class="card" style="min-height:230px;justify-content:center;text-align:center">
+  <div class="q">الغيابُ لا يوجع بقدر ما يوجع الانتظار.</div>
+  <div class="who">تأليف التطبيق</div>
+ </div>
+ <div class="h">الخلفية</div>
+ <div class="swatches"><span class="sw" style="background:#33406A"></span><span class="sw" style="background:#4A3A5E"></span><span class="sw" style="background:#2E4A52"></span><span class="sw" style="background:#5A3B44"></span></div>
+ <div class="h">الخط</div>
+ <div class="chips"><span class="chip on">أميري</span><span class="chip">ثلث</span><span class="chip">ديواني</span></div>
+ <div class="btn">شارك في الستوري</div>
+ <div class="btn ghost">احفظ الصورة</div>
+</div><div class="cap">٣. محرر التصميم</div></div>
+
+<div><div class="phone">
+ <div class="top"><span class="logo">المفضلة</span><span>١٢ اقتباس</span></div>
+ <div class="chips"><span class="chip on">الكل</span><span class="chip">ليالي السهر</span><span class="chip">غربة</span></div>
+ <div class="item">تجري الرياحُ بما لا تشتهي السُّفنُ.<small>المتنبي</small></div>
+ <div class="item">الغيابُ لا يوجع بقدر ما يوجع الانتظار.<small>تأليف التطبيق</small></div>
+ <div class="btn ghost">+ مجموعة جديدة</div>
+ <div class="nav"><span>الرئيسية</span><span>الكتّاب</span><span class="on">المفضلة</span><span>الإعدادات</span></div>
+</div><div class="cap">٤. المفضلة والمجموعات</div></div>
+
+</div>
+</body>
+</html>
